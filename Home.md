@@ -26,7 +26,12 @@ Pursiainen, Sampsa, and Mikko Kaasalainen. "Electromagnetic 3D subsurface
 imaging with source sparsity for a synthetic object." Inverse Problems
 31.12 (2015): 125004.
 
-Quick instructions: 
+Quick tips to start: 
+
+- Install Matlab Parallel Computing Toolbox
+
+- If using Geoceles on a standard laptop or desktop computer without GPU, 
+edit the row 4 of the geoceles.ini file into "UseGPU 0". The default is 1. 
 
 - Create a surface model in which layers are numerally in an ascending
 order from the innermost to the outermost, i.e., from inside Deep 1, Deep
