@@ -7,3 +7,21 @@ https://github.com/sampsapursiainen/zeffiro_interface/wiki
 
 ![Geoceles logo](https://github.com/sampsapursiainen/Geoceles/blob/master/data/media/pic_1.png)
 
+
+Articles in utilizing the IAS inversion method for asteroids: 
+
+Pursiainen, S., & Kaasalainen, M. (2013). Iterative alternating sequential
+(IAS) method for radio tomography of asteroids in 3D. Planetary and Space
+Science, 82, 84-98.
+
+Pursiainen, S., and M. Kaasalainen. "Detection of anomalies in radio
+tomography of asteroids: Source count and forward errors." Planetary and
+Space Science 99 (2014): 36-47.
+
+Pursiainen, S., & Kaasalainen, M. (2014). Sparse source travel-time
+tomography of a laboratory target: accuracy and robustness of anomaly
+detection. Inverse Problems, 30(11), 114016.
+
+Pursiainen, Sampsa, and Mikko Kaasalainen. "Electromagnetic 3D subsurface
+imaging with source sparsity for a synthetic object." Inverse Problems
+31.12 (2015): 125004.
