@@ -1,7 +1,7 @@
 
 ![Geoceles logo](https://github.com/sampsapursiainen/Geoceles/blob/master/fig/geoceles_logo.png)
 
-Geoceles (© 2018 Sampsa Pursiainen) is a simple tool for finite element based forward and inverse simulations in geimaging of small planetary bodies. With Geoceles, one can segment a realistic multilayer geometry and generate a finite element mesh, if triangular surface grids (in ASCII DAT file format) are available. The current version also allows using a graphics card to speed up the mesh segmentation as well asforward (lead field) and inversion computations. Geoceles inherits from the Zeffiro Interface for Brain Imaging (© 2018 Sampsa Pursiainen). Instructions can be found at:
+Geoceles (© 2018 Sampsa Pursiainen) is a simple tool for finite element based forward and inverse simulations in geimaging of small planetary bodies. With Geoceles, one can segment a realistic multilayer geometry and generate a finite element mesh, if triangular surface grids (in ASCII DAT file format) are available. The current version also allows using a graphics card to speed up the mesh segmentation as well as forward (lead field) and inversion computations. Geoceles inherits from the Zeffiro Interface for Brain Imaging (© 2018 Sampsa Pursiainen). Instructions can be found at:
 
 https://github.com/sampsapursiainen/zeffiro_interface/wiki
 
@@ -55,11 +55,11 @@ size in main window). For example, 500. The default in the box is 50000
 which is kind of a large value.
 
 - Then by pressing the lead field button the lead field will be created.
-One can choose between the vector gravimetry and scalar gravimetrly in the
+One can choose between the vector gravimetry and scalar gravimetry in the
 "imaging method" drop-down box. For me, the scalar version has been easier
 regarding choosing the inversion parameters.
 
-- After generating the lead field, one needs to press" basis
+- After generating the lead field, one needs to press "basis
 interpolation" if the LF interpolation option has not been checked. This
 will enable inverting the data and creating a 3D image out of the
 reconstruction.
